@@ -6,6 +6,8 @@ A faithful, from-scratch recreation of the classic 80s console Tetris experience
 
 ## Play it
 
+🎮 **[Play it online →](https://nickhirras.github.io/tetris-web/)**
+
 No build step, no install. Just open [`index.html`](index.html) in any modern browser — or run:
 
 ```sh
