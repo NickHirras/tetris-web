@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TETRIS '89</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cabinet">
+    <!-- Score panel (left) -->
+    <aside class="panel">
+      <div class="panel-box">
+        <div class="panel-label" id="level-label">LEVEL 1</div>
+        <div class="panel-value" id="level-value">1</div>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label"><span class="blink">LINES</span></div>
+        <div class="panel-value" id="lines-value">000</div>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label">SCORE</div>
+        <div class="panel-value" id="score-value">000000</div>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label" id="hi-label">TOP SCORE</div>
+        <div class="panel-value" id="hi-value">000000</div>
+      </div>
+      <div class="panel-box controls">
+        <div class="ctl">&larr;&nbsp;/&nbsp;D</div>
+        <div class="ctl">&rarr;&nbsp;/&nbsp;F</div>
+        <div class="ctl">&uarr;&nbsp;/&nbsp;X : ROTATE</div>
+        <div class="ctl">&#9660;&nbsp;/&nbsp;S : SOFT DROP</div>
+        <div class="ctl">SPACE : HARD DROP</div>
+        <div class="ctl">P : PAUSE</div>
+        <div class="ctl">M : SOUND</div>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label">SOUND</div>
+        <button id="mute-btn" title="Toggle sound (M)">ON</button>
+      </div>
+    </aside>
+
+    <!-- Playfield -->
+    <main class="board-wrap">
+      <canvas id="board" width="240" height="480"></canvas>
+      <!-- overlays -->
+      <div class="overlay" id="overlay">
+        <div class="title-art">
+          <span>TETRIS</span>
+          <div class="title-sub">'89 CLASSIC</div>
+        </div>
+        <div id="overlay-msg">PRESS ENTER (or TAP) TO START</div>
+      </div>
+    </main>
+
+    <!-- Next piece panel (right) -->
+    <aside class="panel">
+      <div class="panel-box">
+        <div class="panel-label">NEXT</div>
+        <canvas id="next" width="120" height="120"></canvas>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label">BONUS</div>
+        <div class="panel-value" id="bonus-value">000000</div>
+      </div>
+      <div class="panel-box">
+        <div class="panel-label">TETRIS-89<br>©88-89</div>
+        <div class="panel-value tiny">PLAY<br>NICE</div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Touch controls (mobile) -->
+  <div class="touch-controls">
+    <button data-action="left">&#9664;</button>
+    <button data-action="rotate">&#10227;</button>
+    <button data-action="right">&#9654;</button>
+    <button data-action="down">&#9660;</button>
+    <button data-action="drop">&#8595;</button>
+  </div>
+
+  <script src="tetris.js"></script>
+</body>
+</html>
